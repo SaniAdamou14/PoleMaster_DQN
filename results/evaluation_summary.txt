@@ -1,0 +1,5 @@
+Random Agent
+{'mean': np.float64(20.75), 'min': np.float64(9.0), 'max': np.float64(40.0), 'std': np.float64(9.380165243747042)}
+
+Trained DQN
+{'mean': np.float64(231.2), 'min': np.float64(221.0), 'max': np.float64(243.0), 'std': np.float64(6.910861017268398)}
